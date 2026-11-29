@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Control de horas</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+// Cualquier dirección mal escrita (mayúsculas, link viejo, página que no existe) va a la app.
+(function () {
+  var BASE = 'https://orch-horas.github.io/control-horas/';
+  var p = location.pathname.toLowerCase().replace(/^\/control-horas\//, '').replace(/^\/+/, '');
+  var conocidas = ['app.html', 'index.html', ''];
+  var destino = BASE + (conocidas.indexOf(p) >= 0 ? p : '');
+  location.replace(destino + location.search);
+})();
+</script>
+<style>body{font-family:Arial,sans-serif;background:#F8F6FB;color:#3E1D66;text-align:center;padding:60px 20px}a{color:#5C2D91;font-weight:bold}</style>
+</head><body>
+<p>Abriendo Control de horas…</p>
+<p>Si no abre sola, tocá: <a href="https://orch-horas.github.io/control-horas/">orch-horas.github.io/control-horas</a></p>
+</body></html>
